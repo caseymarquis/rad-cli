@@ -1,6 +1,6 @@
 [project]
 name = "rad-cli"
-version = "0.0.1"
+version = "0.1.0"
 description = "File-based CLI routing for Python — build and organize command-line tooling by filesystem layout."
 readme = "README.md"
 license = "MIT"

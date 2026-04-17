@@ -45,7 +45,7 @@ from rad_cli import Def, RouteCtx
 PYPROJECT = """\
 [project]
 name = "__NAME__"
-version = "0.0.1"
+version = "0.1.0"
 description = "A CLI app built with rad-cli."
 readme = "README.md"
 requires-python = ">=3.12"
